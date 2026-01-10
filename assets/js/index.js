@@ -17,6 +17,8 @@ let themeBtns = Array.from(document.querySelectorAll('#theme-colors-grid .btn-co
 let closeSettingsBtn = document.getElementById('close-settings');
 let resetSettingsBtn = document.getElementById('reset-settings');
 let upBtn = document.getElementById('scroll-to-top');
+let mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+let navLinks = document.querySelector('.nav-links');
 //set initial theme based on local storage
 if (localStorage.getItem('mode')) {
    if (localStorage.getItem('mode') === 'dark') {
@@ -245,7 +247,9 @@ function updateIndicators() {
 }
 
 
-
+mobileMenuBtn.addEventListener('click', () => {
+   navLinks.classList.toggle('active');
+});
 
 
 

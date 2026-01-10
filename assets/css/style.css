@@ -3842,3 +3842,9 @@ button.btn-color:hover {
 #themePink {
    background: linear-gradient(135deg, #ec4899, var(--color-orange-400));
 }
+.mobile-menu-btn{
+  width: 1.5rem;
+   height: 1.5rem;
+   margin-left: 1rem;
+
+}
